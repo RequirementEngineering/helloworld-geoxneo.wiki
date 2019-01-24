@@ -1,0 +1,13 @@
+# Wiki de George Rodríguez 160000
+## BMP 
+### Business process management (BPM) is a discipline in operations management in which people use various methods to discover, model, analyze, measure, improve, optimize, and automate business processes.
+## UML
+### The Unified Modeling Language (UML) is a general-purpose, developmental, modeling language in the field of software engineering, that is intended to provide a standard way to visualize the design of a system.
+## Machine Learning
+### Machine learning (ML) is a category of algorithm that allows software applications to become more accurate in predicting outcomes without being explicitly programmed.
+## XML
+### Extensible Markup Language (XML) is a markup language that defines a set of rules for encoding documents in a format that is both human-readable and machine-readable.
+## Java virtual machine (JVM)
+### is a virtual machine that enables a computer to run Java programs as well as programs written in other languages that are also compiled to Java bytecode.
+## Apache Hadoop
+### is a collection of open-source software utilities that facilitate using a network of many computers to solve problems involving massive amounts of data and computation.
