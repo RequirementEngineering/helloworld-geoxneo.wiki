@@ -11,3 +11,7 @@
 ### is a virtual machine that enables a computer to run Java programs as well as programs written in other languages that are also compiled to Java bytecode.
 ## Apache Hadoop
 ### is a collection of open-source software utilities that facilitate using a network of many computers to solve problems involving massive amounts of data and computation.
+## Big data
+### is a term used to refer to data sets that are too large or complex for traditional data-processing application software to adequately deal with.
+## artificial intelligence (AI)
+### is applied when a machine mimics "cognitive" functions that humans associate with other human minds, such as learning and problem solving.
