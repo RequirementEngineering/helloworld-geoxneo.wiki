@@ -15,3 +15,8 @@
 ### is a term used to refer to data sets that are too large or complex for traditional data-processing application software to adequately deal with.
 ## artificial intelligence (AI)
 ### is applied when a machine mimics "cognitive" functions that humans associate with other human minds, such as learning and problem solving.
+## Deep learning
+### is part of a broader family of machine learning methods based on learning data representations, as opposed to task-specific algorithms.
+## React
+### makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes.
+
