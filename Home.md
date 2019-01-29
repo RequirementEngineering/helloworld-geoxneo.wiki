@@ -19,4 +19,22 @@
 ### is part of a broader family of machine learning methods based on learning data representations, as opposed to task-specific algorithms.
 ## React
 ### makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes.
+## Institute of Electrical and Electronics Engineers (IEEE)
+### is a professional association with its corporate office in New York City and its operations center in Piscataway, New Jersey. It was formed in 1963 from the amalgamation of the American Institute of Electrical Engineers and the Institute of Radio Engineers.
 
+# TIOBE Programming Community Index Definition
+Since there are many questions about the way the TIOBE index is assembled, a special page is devoted to its definition. Basically the calculation comes down to counting hits for the search query
+
++"<language> programming"
+In the next few sections it is explained what search engines qualify, what programming languages qualify and how the ratings are exactly calculated.
+
+## Search Engines
+There are 25 search engines that are used to calculate the TIOBE index. The selected search engines are the 25 highest ranked websites of Alexa that meet the following conditions:
+
+The entry page of the site contains a search facility
+The result of querying the site contains an indication of the number of page hits
+The results should be available in HTML with clear tags
+Search engines in languages with special characters should be encoded properly
+The search engine should at least return 1 hit for 1 query
+The results of querying the site shouldn't contain too many outliers
+Porn sites are excluded
